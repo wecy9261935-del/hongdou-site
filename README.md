@@ -55,12 +55,7 @@
 目前官网上的作品包括：
 
 <p align="center">
-  <img src="images/posters/binglongzhinian.webp" alt="红豆短剧《冰龙执念》海报" width="140">
-  <img src="images/posters/congbeiweiyahuan-daofuzhongchonger.webp" alt="红豆短剧《从卑微丫鬟到府中宠儿》海报" width="140">
-  <img src="images/posters/chuanyuehouwochengleshizundadizi.webp" alt="红豆短剧《穿越后我成了师尊大弟子》海报" width="140">
-  <img src="images/posters/qiyueqinixi-haomenguinv.webp" alt="红豆短剧《契约妻逆袭：豪门贵女》海报" width="140">
-  <img src="images/posters/zhenqianjindehuangyefuchou.webp" alt="红豆短剧《真千金的荒野复仇》海报" width="140">
-  <img src="images/posters/daxiaxiahai-zuotoupaixianggong.webp" alt="红豆短剧《大侠下海，做头牌相公》海报" width="140">
+  <img src="images/posters-grid.webp" alt="红豆短剧作品海报：《冰龙执念》《从卑微丫鬟到府中宠儿》《穿越后我成了师尊大弟子》《契约妻逆袭：豪门贵女》《真千金的荒野复仇》《大侠下海，做头牌相公》" width="900">
 </p>
 
 | 作品 | 题材 |
