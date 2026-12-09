@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wecy9261935-del.github.io/hongdou-site/sitemap.xml
