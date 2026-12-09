@@ -1,5 +1,9 @@
 # 红豆短剧官网 | AI短剧和漫剧官方每日更新
 
+<p align="center">
+  <a href="https://hongdoudrama.com/"><img src="images/logo.png" alt="红豆短剧官网 HONGDOU DRAMA" width="420"></a>
+</p>
+
 点击访问：<a href="https://hongdoudrama.com/">红豆短剧官网</a>
 
 点击访问：<a href="https://hongdoudrama.com/zh-Hant">红豆短剧繁体官网</a>
@@ -37,9 +41,27 @@
 - 获取官方 App 的下载入口与版本说明
 - 确认官方社群账号，例如 X 与 Telegram 的正确链接
 
+<p align="center">
+  <img src="images/app/app-screen-1.webp" alt="红豆短剧 App 首页：捉妖师推荐与排行榜" width="200">
+  <img src="images/app/app-screen-2.webp" alt="红豆短剧 App 剧库：按类型、主题、剧设筛选" width="200">
+  <img src="images/app/app-screen-3.webp" alt="红豆短剧 App 红豆推荐榜" width="200">
+  <img src="images/app/app-screen-4.webp" alt="红豆短剧 App 播放页：捉妖师第 5 集" width="200">
+</p>
+
+<p align="center">App 界面：首页与排行榜、剧库题材筛选、红豆推荐榜、播放页</p>
+
 ## 红豆短剧有哪些作品？
 
 目前官网上的作品包括：
+
+<p align="center">
+  <img src="images/posters/binglongzhinian.webp" alt="红豆短剧《冰龙执念》海报" width="140">
+  <img src="images/posters/congbeiweiyahuan-daofuzhongchonger.webp" alt="红豆短剧《从卑微丫鬟到府中宠儿》海报" width="140">
+  <img src="images/posters/chuanyuehouwochengleshizundadizi.webp" alt="红豆短剧《穿越后我成了师尊大弟子》海报" width="140">
+  <img src="images/posters/qiyueqinixi-haomenguinv.webp" alt="红豆短剧《契约妻逆袭：豪门贵女》海报" width="140">
+  <img src="images/posters/zhenqianjindehuangyefuchou.webp" alt="红豆短剧《真千金的荒野复仇》海报" width="140">
+  <img src="images/posters/daxiaxiahai-zuotoupaixianggong.webp" alt="红豆短剧《大侠下海，做头牌相公》海报" width="140">
+</p>
 
 | 作品 | 题材 |
 | --- | --- |
